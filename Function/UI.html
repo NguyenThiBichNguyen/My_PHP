@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý học sinh</title>
+</head>
+<body>
+
+    <h2>QUẢN LÝ KẾT QUẢ HỌC SINH</h2>
+
+    <form action="Xuly.php" method="post">
+
+        Chọn năm học:
+        <select name="namhoc">
+            <option value="1">Năm 1</option>
+            <option value="2">Năm 2</option>
+        </select>
+
+        <br><br>
+
+        Email:
+        <input type="text" name="email" required>
+
+        <br><br>
+
+        Điểm học kỳ 1:
+        <input type="number" name="hk1" min="0" max="10" step="0.1" required>
+
+        <br><br>
+
+        Điểm học kỳ 2:
+        <input type="number" name="hk2" min="0" max="10" step="0.1" required>
+
+        <br><br>
+
+        <button type="submit" name="xem">Xem kết quả</button>
+
+    </form>
+
+</body>
+</html>
+
